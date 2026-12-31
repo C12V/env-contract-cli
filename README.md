@@ -2,7 +2,7 @@
 
 Guia de validação de variáveis de ambiente para CI/CD e pre-commit em Python 3.13 (apenas stdlib, zero dependências externas).
 
-A ferramenta faz parse de arquivos `.env` (aspas simples e duplas, multiline, escapes, `export`, comentários e valores contendo `=`), valida tipos e segredos usando entropia de Shannon, detecta drift entre `.env` e `.env.example`, gera `.env.example` sanitizado e varre arquivos `.py`, `.js` e `.ts` atrás de variáveis usadas mas ausentes no contrato.
+A ferramenta faz parse de arquivos `.env` (aspas simples e duplas, multiline, escapes, `export`, comentários e valores contendo `=`), válida tipos e segredos usando entropia de Shannon, detecta drift entre `.env` e `.env.example`, gera `.env.example` sanitizado e varre arquivos `.py`, `.js` e `.ts` atrás de variáveis usadas mas ausentes no contrato.
 
 ## Exemplo de `env.schema.json`
 
